@@ -1,3 +1,4 @@
+{{- if eq .chezmoi.os "darwin" -}}
 #!/bin/bash
 
 set -e
@@ -32,3 +33,4 @@ echo "Cleaning up temporary files..."
 rm -rf "${TEMP_DIR}"
 
 echo "Tailscale ${TAILSCALE_VERSION} has been successfully installed!"
+{{ end -}}
